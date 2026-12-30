@@ -1,34 +1,26 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-
+subtitle: Theoretical & Computational Chemistry · Molecular Modeling · Nonlinear Optics
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
+  image: tarcius.jpeg
+  image_circular: false
+selected_papers: true
+social: true
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
+  enabled: false
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am **Dr. Tárcius Nascimento Ramos**, a Postdoctoral Researcher and Visiting Professor at the **University of Namur (UNamur)**, Belgium, affiliated with the **Theoretical Chemistry Lab** and the **Namur Institute of Structured Matter (NISM)**.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research combines **classical molecular dynamics, quantum chemistry, multiscale modeling, and machine learning** to investigate the linear and nonlinear optical responses of molecular systems. I am particularly interested in **second-harmonic generation and two-photon absorption**, solvent and aggregation effects on molecular systems, and machine-learning models for predicting linear and nonlinear optical responses.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I received my PhD in Physics from the **University of São Paulo (USP)** in 2020 under the supervision of Prof. Sylvio Canuto. Since 2020, I have been conducting research at UNamur, including an F.R.S.-FNRS *Chargé de Recherche* postdoctoral fellowship (2022–2025) and teaching *Advanced Theoretical Chemistry* (`SCHIM102`) since 2023.
+
+**Profiles:** [ORCID](https://orcid.org/0000-0002-5806-6796) · [Google Scholar](https://scholar.google.be/citations?user=mCxqNhkAAAAJ) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55555685500) · [UNamur Research Portal](https://researchportal.unamur.be/en/persons/tarcius-nascimento-ramos)
+
+**Contact:** {% al_email_protect_link site.data.socials.email %}

@@ -1,14 +1,35 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - tarciusnramos
 
 repo_description_lines_max: 2
 
+gitlab_unamur_repos:
+  - name: multiscale_krr
+    path: tarciusnramos/multiscale_krr
+    url: https://gitlab.unamur.be/tarciusnramos/multiscale_krr
+    language: Python
+    description: >-
+      Training and predicting polarizability and first hyperpolarizability tensors of embedded water clusters
+      using single and multiscale tensorial SOAP kernels (CPU and CUDA).
+    paper_label: "J. Phys. Chem. A 130, 9654–9665 (2026)"
+    paper_url: https://doi.org/10.1021/acs.jpca.6c05875
+  - name: sa-gprt
+    path: tarciusnramos/sa-gprt
+    url: https://gitlab.unamur.be/tarciusnramos/sa-gprt
+    language: Python
+    description: >-
+      Modified TENSOAP implementation for Symmetry-Adapted Gaussian Process Regression (SA-GPR) of molecular
+      tensors, including hyperparameter optimization routines.
+    paper_label: "J. Chem. Theory Comput. 22, 12858–12871 (2026)"
+    paper_url: https://doi.org/10.1021/acs.jctc.6c01942
+
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - name: muspec
+    path: tarciusnramos/muspec
+    url: https://github.com/tarciusnramos/muspec
+    language: Python
+    description: >-
+      Multiconfigurational spectral convolution tool for simulating linear and two-photon absorption spectra
+      including homogeneous and inhomogeneous line-width broadening.
+    paper_label: "J. Mol. Liq. 301, 112405 (2020)"
+    paper_url: https://doi.org/10.1016/j.molliq.2019.112405

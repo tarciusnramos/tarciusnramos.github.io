@@ -1,9 +1,79 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"JPCA":
+  short_name: "J. Phys. Chem. A"
+  url: https://pubs.acs.org/journal/jpcafh
+  color: "#1b6b46"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"JPCB":
+  short_name: "J. Phys. Chem. B"
+  url: https://pubs.acs.org/journal/jpcbfk
+  color: "#1b6b46"
 
-"Vision":
-  color: "#009f36"
+"JPCC":
+  short_name: "J. Phys. Chem. C"
+  url: https://pubs.acs.org/journal/jpccck
+  color: "#1b6b46"
+
+"JCTC":
+  short_name: "J. Chem. Theory Comput."
+  url: https://pubs.acs.org/journal/jctcce
+  color: "#1b6b46"
+
+"JCIM":
+  short_name: "J. Chem. Inf. Model."
+  url: https://pubs.acs.org/journal/jcisd8
+  color: "#1b6b46"
+
+"JCP":
+  short_name: "J. Chem. Phys."
+  url: https://pubs.aip.org/aip/jcp
+  color: "#1b6b46"
+
+"PCCP":
+  short_name: "Phys. Chem. Chem. Phys."
+  url: https://pubs.rsc.org/en/journals/journalissues/cp
+  color: "#1b6b46"
+
+"JML":
+  short_name: "J. Mol. Liq."
+  url: https://www.sciencedirect.com/journal/journal-of-molecular-liquids
+  color: "#1b6b46"
+
+"TCA":
+  short_name: "Theor. Chem. Acc."
+  url: https://link.springer.com/journal/214
+  color: "#1b6b46"
+
+"ACIE":
+  short_name: "Angew. Chem. Int. Ed."
+  url: https://onlinelibrary.wiley.com/journal/15213773
+  color: "#1b6b46"
+
+"AOM":
+  short_name: "Adv. Opt. Mater."
+  url: https://onlinelibrary.wiley.com/journal/21951071
+  color: "#1b6b46"
+
+"Commun. Chem.":
+  short_name: "Commun. Chem."
+  url: https://www.nature.com/commschem/
+  color: "#1b6b46"
+
+"ChemPhotoChem":
+  short_name: "ChemPhotoChem"
+  url: https://chemistry-europe.onlinelibrary.wiley.com/journal/23670932
+  color: "#1b6b46"
+
+"ChemistryOpen":
+  short_name: "ChemistryOpen"
+  url: https://chemistry-europe.onlinelibrary.wiley.com/journal/21911363
+  color: "#1b6b46"
+
+"ChemPhysChem":
+  short_name: "ChemPhysChem"
+  url: https://chemistry-europe.onlinelibrary.wiley.com/journal/14397641
+  color: "#1b6b46"
+
+"PRE":
+  short_name: "Phys. Rev. E"
+  url: https://journals.aps.org/pre/
+  color: "#1b6b46"

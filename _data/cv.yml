@@ -1,189 +1,200 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Tárcius Nascimento Ramos
+  label: Visiting Professor & Postdoctoral Researcher
+  email: tarcius.nascimento@unamur.be
+  website: https://tarciusnramos.github.io
+  location: Namur, Belgium
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
+  summary: >-
+    Theoretical and computational chemist at the University of Namur (Namur Institute of Structured Matter),
+    developing multiscale modeling and machine-learning approaches to investigate linear and nonlinear optical
+    properties of molecules in solution, molecular aggregates, and liquid interfaces.
 
   address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+    street: "Rue de Bruxelles 61"
+    city: Namur
+    region: Belgium
+    postalCode: "5000"
+
+  social_networks:
+    - network: ORCID
+      username: 0000-0002-5806-6796
+    - network: Google Scholar
+      username: mCxqNhkAAAAJ
+    - network: GitHub
+      username: tarciusnramos
+    - network: GitLab
+      username: tarciusnramos
 
   sections:
+    Experience:
+      - company: University of Namur — Namur Institute of Structured Matter (NISM)
+        position: Visiting Professor
+        location: Namur, Belgium
+        start_date: 2024
+        end_date: present
+        highlights:
+          - Lecturer in Advanced Theoretical Chemistry (SCHIM102), covering classical molecular dynamics and density functional theory.
+
+      - company: University of Namur — Namur Institute of Structured Matter (NISM)
+        position: Postdoctoral Researcher
+        location: Namur, Belgium
+        start_date: 2025
+        end_date: 2027
+        highlights:
+          - Multiscale computational modeling and machine-learning approaches for nonlinear optical and chiroptical properties in condensed phases.
+
+      - company: University of Namur — Namur Institute of Structured Matter (NISM)
+        position: F.R.S.-FNRS Postdoctoral Researcher (Chargé de Recherche)
+        location: Namur, Belgium
+        start_date: 2022
+        end_date: 2025
+        highlights:
+          - Principal investigator of the LASHG/MM project investigating liquid–air interfacial second-harmonic generation via multiscale molecular modeling.
+
+      - company: University of Namur — Namur Institute of Structured Matter (NISM)
+        position: Postdoctoral Researcher
+        location: Namur, Belgium
+        start_date: 2020
+        end_date: 2022
+        highlights:
+          - Multiscale theoretical chemistry investigation of dynamical chromophore–ion interactions and nonlinear optical properties in solution.
+
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
+      - institution: University of São Paulo (USP) — Physics Institute
+        location: São Paulo, Brazil
         area: Physics
         studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+        start_date: 2015
+        end_date: 2020
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Thesis: Two-photon absorption spectroscopy in organic molecules including solvent effects."
+          - "Supervisor: Prof. Dr. Sylvio Roberto Accioly Canuto (FAPESP Fellow)."
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
+      - institution: University of Namur — Namur Institute of Structured Matter (NISM)
+        location: Namur, Belgium
+        area: Theoretical Chemistry
+        studyType: PhD Research Internship
+        start_date: 2018
+        end_date: 2019
+        highlights:
+          - "Topic: QM/MM investigation of electric field-induced second-harmonic generation (EFISHG)."
+          - "Host: Prof. Dr. Benoît Champagne (FAPESP Abroad Internship Fellow)."
+
+      - institution: University of São Paulo (USP) — Physics Institute
+        location: São Paulo, Brazil
         area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+        studyType: MSc
+        start_date: 2013
+        end_date: 2015
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Thesis: Solvent effects in absorption and emission spectra of dimethoxy curcumin."
+          - "Supervisor: Prof. Dr. Sylvio Roberto Accioly Canuto (FAPESP Fellow)."
 
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - institution: Universidade Estadual Paulista Júlio de Mesquita Filho (UNESP) — IGCE
+        location: Rio Claro, Brazil
+        area: Physics
+        studyType: BSc
+        start_date: 2009
+        end_date: 2012
         highlights:
-          - Relativity
-          - Description 2.
-
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - "Thesis: Control of the chaotic dynamics of the driven Morse oscillator."
+          - "Supervisor: Prof. Dr. Emanuel Fernandes de Lima (FAPESP Fellow)."
 
     Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - title: KCVC–SRC Incentive Award
+        date: 2026
+        awarder: Royal Flemish Chemical Society (KVCV) & Société Royale de Chimie (SRC)
+        summary: Awarded by the Belgian chemical societies to early-career chemists for excellence in research.
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - title: 2024 PCCP HOT Articles
+        date: 2024
+        awarder: Physical Chemistry Chemical Physics (Royal Society of Chemistry)
+        summary: Highlighted publication on disentangling the molecular polarizability and first hyperpolarizability of methanol–air interfaces.
 
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - title: Best Academic Performance in the Bachelor's Degree
+        date: 2013
+        awarder: Universidade Estadual Paulista (UNESP)
+        summary: Distinction for highest academic performance in the BSc in Physics program.
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+    Fellowships and Grants:
+      - label: "2026"
+        details: "Research Project PDR — F.R.S.-FNRS (Belgium)"
+      - label: "2022–2025"
+        details: "Postdoctoral Fellowship (Chargé de Recherche) — F.R.S.-FNRS (Belgium)"
+      - label: "2018–2019"
+        details: "PhD Abroad Research Internship Fellowship — FAPESP (Brazil / Belgium)"
+      - label: "2015–2019"
+        details: "PhD Fellowship — FAPESP (Brazil)"
+      - label: "2013–2015"
+        details: "MSc Fellowship — FAPESP (Brazil)"
+      - label: "2011–2012"
+        details: "Undergraduate Research Fellowship — FAPESP (Brazil)"
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+      - name: "LASHG/MM: Liquid–Air Interfacial Second-Harmonic Generation"
+        summary: Multiscale molecular modeling (MD + ITIM + polarizable QM/MM) of second-harmonic generation at water–vacuum and 1-alcohol–air interfaces at UNamur (NISM).
+        start_date: 2022
+        end_date: 2025
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - Layer-by-layer analysis of molecular polarizability and first hyperpolarizability across liquid–air interfaces.
+          - Identified interfacial bilayer contributions in longer-chain 1-alcohols.
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: "Machine Learning for Molecular Optical Tensors"
+        summary: Symmetry-adapted kernel (SA-GPR, multiscale KRR) and neural-network models for predicting polarizabilities and hyperpolarizabilities in explicit liquid environments.
+        start_date: 2024
+        end_date: present
+        highlights:
+          - Open-source implementations published on UNamur GitLab (multiscale_krr and sa-gprt).
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: "Dynamical Chromophore–Ion Interactions & Aggregation"
+        summary: Multiscale theoretical chemistry investigation of stilbazolium ion-pair aggregation and supramolecular assemblies probed by EFISHG and HRS at UNamur.
+        start_date: 2020
+        end_date: 2022
+        highlights:
+          - Linked dimeric aggregate geometries to concentration-dependent nonlinear optical responses.
+
+    Teaching and Mentoring:
+      - label: "University of Namur (2023–present)"
+        details: "Lecturer, Advanced Theoretical Chemistry (SCHIM102, Master 1) — 48h lectures and >120h practical sessions covering classical MD and DFT/TD-DFT."
+      - label: "Graduate Mentoring & Juries (2020–present)"
+        details: "Informal mentoring of 4 graduate students (1 MSc, 3 PhD); thesis jury member for 1 MSc defense (2022) and 1 PhD defense (2023)."
+      - label: "University of São Paulo (2013–2014)"
+        details: "Teaching Assistant for Thermodynamics (4300159, 120h), Thermodynamics & Statistics (4300259, 120h), and Complements of Classical Mechanics (4300458, 68h)."
+
+    Academic Service:
+      - label: "2025–present"
+        details: "Invited Guest Editor, CHITEL/QUITEL 2024 Special Collection, Theoretical Chemistry Accounts (Springer)."
+      - label: "2024"
+        details: "Member of the Local Organizing Committee, CHITEL2024 (Namur, Belgium; ~150 participants from 20 countries)."
+      - label: "2020–present"
+        details: "External peer reviewer for Nature Communications, Angewandte Chemie, Dyes and Pigments, and Spectrochimica Acta Part A."
+
+    Skills:
+      - name: Theoretical & Computational Chemistry
+        icon: fa-solid fa-atom
+        keywords:
+          - Multiscale QM/MM
+          - Classical Molecular Dynamics
+          - Density Functional Theory (DFT/TD-DFT)
+          - Nonlinear Optics (SHG, EFISHG, HRS, TPA)
+          - Interfacial Spectroscopy (ITIM)
+
+      - name: Machine Learning & Scientific Computing
+        icon: fa-solid fa-code
+        keywords:
+          - Symmetry-Adapted Gaussian Process Regression (SA-GPR)
+          - Kernel Ridge Regression
+          - Equivariant Neural Networks
+          - Python
+          - High-Performance Computing
+
+    Languages:
+      - name: Portuguese
+        summary: Native
+
+      - name: English
+        summary: Advanced (speaking, listening, reading, writing)
+
+      - name: French
+        summary: Intermediate (speaking, listening, reading, writing)
