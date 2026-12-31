@@ -2,8 +2,7 @@ name: Render a CV
 on:
   push:
     branches:
-      - main
-      - master
+      - tarcius
     paths:
       - "_data/cv.yml"
       - "assets/rendercv/design.yaml"
