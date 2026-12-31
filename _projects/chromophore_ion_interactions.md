@@ -8,12 +8,15 @@ category: research
 related_publications: true
 ---
 
-**Host institution:** Unit of Theoretical and Structural Physico-Chemistry & Namur Institute of Structured Matter (NISM), University of Namur, Belgium
-**Role:** Principal Investigator (Postdoctoral Researcher) · **Co-PI:** Prof. Benoît Champagne · **Period:** March 2020 – February 2022
+**Host institution:** Theoretical Chemistry Lab & Namur Institute of Structured Matter (NISM), University of Namur, Belgium
+
+**Role:** Postdoctoral Researcher (University of Namur) · **Supervisor:** Prof. Benoît Champagne
+
+**Period:** March 2020 – October 2022
 
 ### Overview
 
-Intermolecular association and supramolecular organization strongly modulate the macroscopic nonlinear optical (NLO) responses of organic chromophores in solution. This project combined classical molecular dynamics simulations with sequential QM/MM quantum-chemical calculations to uncover how anion–cation pairing, self-aggregation, and supramolecular assembly control second-harmonic generation (SHG) and electric field-induced second-harmonic generation (EFISHG) observables.
+Intermolecular association and supramolecular organization strongly modulate the macroscopic nonlinear optical (NLO) responses of organic chromophores in solution. This project combined classical molecular dynamics simulations with sequential QM/MM quantum chemical calculations to uncover how anion–cation pairing, self-aggregation, and supramolecular assembly control second harmonic generation (SHG) and electric field-induced second harmonic generation (EFISHG) observables.
 
 ### Key findings
 

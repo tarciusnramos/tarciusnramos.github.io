@@ -1,7 +1,6 @@
 cv:
   name: Tárcius Nascimento Ramos
-  label: Visiting Professor & Postdoctoral Researcher
-  email: tarcius.nascimento@unamur.be
+  label: Postdoctoral Researcher & Visiting Professor
   website: https://tarciusnramos.github.io
   location: Namur, Belgium
   image: ""
@@ -34,7 +33,7 @@ cv:
         start_date: 2024
         end_date: present
         highlights:
-          - Lecturer in Advanced Theoretical Chemistry (SCHIM102), covering classical molecular dynamics and density functional theory.
+          - Lecturer in Advanced Theoretical Chemistry (SCHIM102), covering classical molecular dynamics (2024-2026) and density functional theory (2026 - present).
 
       - company: University of Namur — Namur Institute of Structured Matter (NISM)
         position: Postdoctoral Researcher
@@ -50,7 +49,7 @@ cv:
         start_date: 2022
         end_date: 2025
         highlights:
-          - Principal investigator of the LASHG/MM project investigating liquid–air interfacial second-harmonic generation via multiscale molecular modeling.
+          - Liquid–air interfacial second harmonic generation responses via multiscale molecular modeling.
 
       - company: University of Namur — Namur Institute of Structured Matter (NISM)
         position: Postdoctoral Researcher
@@ -58,7 +57,7 @@ cv:
         start_date: 2020
         end_date: 2022
         highlights:
-          - Multiscale theoretical chemistry investigation of dynamical chromophore–ion interactions and nonlinear optical properties in solution.
+          - Multiscale modeling for investigating dynamical interactions of ion pairs and their effects on nonlinear optical properties.
 
     Education:
       - institution: University of São Paulo (USP) — Physics Institute
@@ -69,16 +68,16 @@ cv:
         end_date: 2020
         highlights:
           - "Thesis: Two-photon absorption spectroscopy in organic molecules including solvent effects."
-          - "Supervisor: Prof. Dr. Sylvio Roberto Accioly Canuto (FAPESP Fellow)."
+          - "Supervisor: Prof. Dr. Sylvio Canuto (FAPESP Fellow)."
 
       - institution: University of Namur — Namur Institute of Structured Matter (NISM)
         location: Namur, Belgium
-        area: Theoretical Chemistry
+        area: Computational Chemistry
         studyType: PhD Research Internship
         start_date: 2018
         end_date: 2019
         highlights:
-          - "Topic: QM/MM investigation of electric field-induced second-harmonic generation (EFISHG)."
+          - "Topic: QM/MM investigation of electric field-induced second harmonic generation (EFISHG)."
           - "Host: Prof. Dr. Benoît Champagne (FAPESP Abroad Internship Fellow)."
 
       - institution: University of São Paulo (USP) — Physics Institute
@@ -89,7 +88,7 @@ cv:
         end_date: 2015
         highlights:
           - "Thesis: Solvent effects in absorption and emission spectra of dimethoxy curcumin."
-          - "Supervisor: Prof. Dr. Sylvio Roberto Accioly Canuto (FAPESP Fellow)."
+          - "Supervisor: Prof. Dr. Sylvio Canuto (FAPESP Fellow)."
 
       - institution: Universidade Estadual Paulista Júlio de Mesquita Filho (UNESP) — IGCE
         location: Rio Claro, Brazil
@@ -107,11 +106,6 @@ cv:
         awarder: Royal Flemish Chemical Society (KVCV) & Société Royale de Chimie (SRC)
         summary: Awarded by the Belgian chemical societies to early-career chemists for excellence in research.
 
-      - title: 2024 PCCP HOT Articles
-        date: 2024
-        awarder: Physical Chemistry Chemical Physics (Royal Society of Chemistry)
-        summary: Highlighted publication on disentangling the molecular polarizability and first hyperpolarizability of methanol–air interfaces.
-
       - title: Best Academic Performance in the Bachelor's Degree
         date: 2013
         awarder: Universidade Estadual Paulista (UNESP)
@@ -119,9 +113,13 @@ cv:
 
     Fellowships and Grants:
       - label: "2026"
-        details: "Research Project PDR — F.R.S.-FNRS (Belgium)"
+        details: "Research Project PDR — F.R.S.-FNRS (Belgium) in collaboration with Prof. Dr. Benoît Champagne"
+      - label: "2025–present"
+        details: "Postdoctoral Fellowship — University of Namur (Belgium)"
       - label: "2022–2025"
         details: "Postdoctoral Fellowship (Chargé de Recherche) — F.R.S.-FNRS (Belgium)"
+      - label: "2020–2022"
+        details: "Postdoctoral Fellowship — University of Namur (Belgium)"
       - label: "2018–2019"
         details: "PhD Abroad Research Internship Fellowship — FAPESP (Brazil / Belgium)"
       - label: "2015–2019"
@@ -132,8 +130,8 @@ cv:
         details: "Undergraduate Research Fellowship — FAPESP (Brazil)"
 
     Projects:
-      - name: "LASHG/MM: Liquid–Air Interfacial Second-Harmonic Generation"
-        summary: Multiscale molecular modeling (MD + ITIM + polarizable QM/MM) of second-harmonic generation at water–vacuum and 1-alcohol–air interfaces at UNamur (NISM).
+      - name: "Liquid–Air Interfacial Second Harmonic Generation"
+        summary: Multiscale molecular modeling of second harmonic generation at liquid-air interfaces at UNamur (NISM).
         start_date: 2022
         end_date: 2025
         highlights:
@@ -147,7 +145,7 @@ cv:
         highlights:
           - Open-source implementations published on UNamur GitLab (multiscale_krr and sa-gprt).
 
-      - name: "Dynamical Chromophore–Ion Interactions & Aggregation"
+      - name: "Dynamical Ion-Pair Interactions & Aggregation"
         summary: Multiscale theoretical chemistry investigation of stilbazolium ion-pair aggregation and supramolecular assemblies probed by EFISHG and HRS at UNamur.
         start_date: 2020
         end_date: 2022
@@ -156,19 +154,19 @@ cv:
 
     Teaching and Mentoring:
       - label: "University of Namur (2023–present)"
-        details: "Lecturer, Advanced Theoretical Chemistry (SCHIM102, Master 1) — 48h lectures and >120h practical sessions covering classical MD and DFT/TD-DFT."
-      - label: "Graduate Mentoring & Juries (2020–present)"
-        details: "Informal mentoring of 4 graduate students (1 MSc, 3 PhD); thesis jury member for 1 MSc defense (2022) and 1 PhD defense (2023)."
+        details: "Lecturer, Advanced Theoretical Chemistry (SCHIM102, Master 1)."
+      - label: "Graduate Mentoring"
+        details: "Mentoring of 4 graduate students (1 MSc, 3 PhD)"
+      - label: "Juries"
+        details: "Thesis jury member for 1 MSc defense (2022) and 1 PhD defense (2023)."
       - label: "University of São Paulo (2013–2014)"
         details: "Teaching Assistant for Thermodynamics (4300159, 120h), Thermodynamics & Statistics (4300259, 120h), and Complements of Classical Mechanics (4300458, 68h)."
 
     Academic Service:
-      - label: "2025–present"
+      - label: "2025"
         details: "Invited Guest Editor, CHITEL/QUITEL 2024 Special Collection, Theoretical Chemistry Accounts (Springer)."
       - label: "2024"
         details: "Member of the Local Organizing Committee, CHITEL2024 (Namur, Belgium; ~150 participants from 20 countries)."
-      - label: "2020–present"
-        details: "External peer reviewer for Nature Communications, Angewandte Chemie, Dyes and Pigments, and Spectrochimica Acta Part A."
 
     Skills:
       - name: Theoretical & Computational Chemistry
@@ -178,7 +176,7 @@ cv:
           - Classical Molecular Dynamics
           - Density Functional Theory (DFT/TD-DFT)
           - Nonlinear Optics (SHG, EFISHG, HRS, TPA)
-          - Interfacial Spectroscopy (ITIM)
+          - Interfacial Spectroscopy
 
       - name: Machine Learning & Scientific Computing
         icon: fa-solid fa-code
@@ -186,8 +184,6 @@ cv:
           - Symmetry-Adapted Gaussian Process Regression (SA-GPR)
           - Kernel Ridge Regression
           - Equivariant Neural Networks
-          - Python
-          - High-Performance Computing
 
     Languages:
       - name: Portuguese

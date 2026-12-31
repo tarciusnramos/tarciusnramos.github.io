@@ -8,11 +8,15 @@ category: research
 related_publications: true
 ---
 
-**Host institution:** Theoretical Chemistry Lab & Namur Institute of Structured Matter (NISM), University of Namur, Belgium (in collaboration with Institut Lumière Matière, Université de Lyon)
+**Host institution:** Theoretical Chemistry Lab & Namur Institute of Structured Matter (NISM), University of Namur, Belgium
+
+**Role:** Postdoctoral Researcher (University of Namur)
+
+**Collaboration:** Institut Lumière Matière, Université de Lyon
 
 ### Overview
 
-Conventional multiscale optical simulations require evaluating quantum-chemical response properties across thousands of thermally sampled configurations, which limits both system size and statistical convergence. This research line develops machine-learning (ML) models capable of predicting rank-2 polarizability and rank-3 first hyperpolarizability tensors for molecules embedded in explicit liquid environments.
+Conventional multiscale optical simulations require evaluating quantum chemical response properties across thousands of thermally sampled configurations, which limits both system size and statistical convergence. This research line develops machine-learning (ML) models capable of predicting polarizability and first hyperpolarizability tensors for molecules embedded in explicit liquid environments.
 
 ### Key findings & open-source software
 
